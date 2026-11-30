@@ -10,6 +10,14 @@ rm -rf public
 hugo --gc --minify
 touch public/.nojekyll
 
+# Conserva le versioni archiviate (v*/) e le anteprime (anteprima-*/) già presenti in gh-pages,
+# con le loro righe «Disallow» nel robots.txt
+git fetch -q origin gh-pages 2>/dev/null || true
+for d in $(git ls-tree -d --name-only origin/gh-pages 2>/dev/null | grep -E '^(v[0-9][^/]*|anteprima-[^/]+)$'); do
+  git archive origin/gh-pages "$d" | tar -x -C public
+  grep -qx "Disallow: /$d/" public/robots.txt 2>/dev/null || printf 'Disallow: /%s/\n' "$d" >> public/robots.txt
+done
+
 export GIT_INDEX_FILE="$(mktemp -u)"
 git add -f public
 tree=$(git write-tree --prefix=public/)
