@@ -26,9 +26,10 @@
 <section id="aiuta" class="sezione contatti">
   <div class="rivela">
     <p class="occhiello">Aiuta Uroboro</p>
-    <h2>Elevare il livello di coscienza</h2>
-    <p class="sez-lead">Chi legge mi chiede: ma poi che vuoi fare con questi artisti, o con il Papa?</p>
-    <p class="sez-lead">Immagino quanto sia prezioso il loro tempo. Potrei dire che voglio confrontarmi con loro su quanto ho scritto, in particolare sul progetto <a href="https://github.com/feroda/1/blob/main/README_it.md" target="_blank" rel="noopener">«1 miliardo per la libertà delicata» ↗</a>. Ma il <strong>motivo principale</strong> è un altro: connettersi per inviare un messaggio comune di fiducia reciproca. Manifestare che la consapevolezza trascende lo status sociale, la ricchezza e la fama, e sfocia, se non in amicizia, in profondo rispetto. E questo è alla portata di tutti quelli che si applicano <strong>armonizzando pensiero, sentimento e volontà</strong>.</p>
+    <h2>Aiuta l'evoluzione</h2>
+    <p class="sez-lead">Qui ho pochissimo spazio per convincerti che la mia richiesta di spazio e tempo ai grandi della Terra sia giustificata.</p>
+    <p class="sez-lead">Ti invito a sentire il video a fondo pagina, sopra la mia immagine. Nel video associo Ildegarda di Bingen a Federico Faggin, la <i>Seity</i> che fluisce, alla <i>Viriditas</i>. Ci potrei collegare <i>Sally</i> e <i>Luce (Tramonti a Nord Est)</i>. Se hai capito di cosa sto parlando o ti incuriosiscono questi temi <a  href="https://t.me/my_uroboro" target="_blank" rel="noopener" data-goatcounter-click="canale-telegram">iscriviti al canale Telegram Uroboro</a>. Ma allo stesso tempo rifletti: con chi posso intendermi velocemente (1 minuto e 30 secondi) su questi argomenti? </p>
+    <p> <strong>armonizzando pensiero, sentimento e volontà</strong>.</p>
     <div class="fratelli">
       {{ partial "fratelli.html" . }}
       <ul class="destinatari fratelli-lista">
@@ -36,12 +37,10 @@
         <li>Mi vedo <strong>fratello d'acqua di <mark>Elisa</mark></strong>, nominato in <em>Se piovesse il tuo nome</em>.</li>
       </ul>
     </div>
-    <p class="sez-lead fratelli-chiusa">Io so che così, tenendoci semplicemente per mano, <strong>possiamo fronteggiare l'ignoranza ed essere noi a chiudere un grande Uroboro</strong>, per elevare il livello di coscienza di chi è di buona volontà.</p>
-    {{ with site.Params.telegram }}<div class="cta centro" style="margin-top:32px"><a class="btn vuoto" href="{{ . }}" target="_blank" rel="noopener" data-goatcounter-click="canale-telegram">{{ partial "icona.html" "telegram" }}Iscriviti al canale Uroboro su Telegram</a></div>{{ end }}
-    <h3 style="margin-top:28px">Come posso aiutare?</h3>
+    <h3 style="margin-top:28px">Cosa posso fare?</h3>
+    <p class="sez-lead fratelli-chiusa">Aiutami a trovare queste persone. Inoltra questo messaggio a <strong>una o due persone che secondo te sono un passo più vicine a loro</strong>, e chiedi di fare lo stesso.</p><p class="sez-lead fratelli-chiusa">Insieme possiamo connetterci per inviare un messaggio comune sull'evoluzione naturale. Manifestare che "i noi di oggi" attraverso la consapevolezza possono superare ogni status sociale, ogni ricchezza e fama, e costruire, se non un'amicizia, un profondo rapporto di rispetto: alla portata di tutti quelli che si applicano.</p>
     {{- $url := site.Params.condividiUrl | default (print site.BaseURL "#aiuta") -}}
     {{- $msg := replace site.Params.condividiTesto "{canale}" (site.Params.telegram | default site.BaseURL) }}
-    <p class="sez-lead" style="margin-top:28px">Per la teoria dei 6 gradi di separazione, tu sei già il primo passo verso Papa Leone XIV, Vasco ed Elisa. Inoltra questo messaggio a <strong>una o due persone che secondo te sono un passo più vicine a loro</strong>, e chiedi di fare lo stesso.</p>
     <div class="cta centro condividi" data-testo="{{ print $url "\n\n" $msg }}">
       <button type="button" class="btn oro condividi-nativo" data-goatcounter-click="condividi-nativo" hidden>{{ partial "icona.html" "condividi" }}Condividi</button>
       <a class="btn oro" data-goatcounter-click="condividi-whatsapp" href="https://wa.me/?text={{ print $url "\n\n" $msg | urlquery }}" target="_blank" rel="noopener">{{ partial "icona.html" "whatsapp" }}Condividi su WhatsApp</a>
