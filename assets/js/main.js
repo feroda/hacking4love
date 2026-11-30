@@ -217,6 +217,10 @@
 (function () {
   var box = document.querySelector('.condividi'); if (!box || !navigator.share) return;
   var b = box.querySelector('.condividi-nativo'); b.hidden = false;
+  // sullo smartphone il menu del telefono contiene già WhatsApp e Telegram: resta un solo bottone
+  if (window.matchMedia && matchMedia('(pointer: coarse)').matches) {
+    box.querySelectorAll('a.btn').forEach(function (a) { a.hidden = true; });
+  }
   b.addEventListener('click', function () {
     navigator.share({ text: box.dataset.testo }).catch(function () {});
   });

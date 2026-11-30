@@ -1,6 +1,6 @@
 {{- /* Quattro pupetti per mano, disposti sulle proporzioni di una croce latina:
-       il Papa in alto (aureola, sorriso accennato: la messa a terra),
-       Vasco (chitarra) ed Elisa (microfono) sui bracci, io (il fanciullino) in basso.
+       il Papa in alto (sorriso accennato: la messa a terra),
+       Vasco (chitarra) ed Elisa (microfono) sui bracci, tutti e tre con l'aureola (angeli), io (il fanciullino) in basso.
        Le mani unite chiudono un cerchio. */ -}}
 {{- $p := slice
   (dict "x" 200 "y" 52  "nome" "Papa"  "lx" 200 "ly" 12  "chi" "papa")
@@ -10,7 +10,7 @@
 {{- /* coppie che si tengono per mano: Papa-Vasco, Papa-Elisa, Vasco-Io, Elisa-Io */ -}}
 {{- $mani := slice (slice 0 1) (slice 0 2) (slice 1 3) (slice 2 3) -}}
 <svg class="fratelli-svg" viewBox="0 0 400 476" role="img" aria-labelledby="fratelli-tit">
-  <title id="fratelli-tit">Quattro figure si tengono per mano a forma di croce: il Papa in alto, Vasco con la chitarra ed Elisa con il microfono ai lati, io in basso.</title>
+  <title id="fratelli-tit">Quattro figure si tengono per mano a forma di croce: il Papa in alto, Vasco con la chitarra ed Elisa con il microfono ai lati, tutti e tre con l'aureola, io in basso.</title>
   {{- /* croce latina accennata: il braccio orizzontale passa per le spalle di Vasco ed Elisa */}}
   <g class="fr-croce" stroke-dasharray="3 7">
     <line x1="200" y1="34" x2="200" y2="430"/>
@@ -41,9 +41,11 @@
     <circle class="fr-testa" cx="{{ .x }}" cy="{{ .y }}" r="22"/>
     <circle class="fr-occhio" cx="{{ sub .x 7 }}" cy="{{ sub .y 5 }}" r="2.6"/>
     <circle class="fr-occhio" cx="{{ add .x 7 }}" cy="{{ sub .y 5 }}" r="2.6"/>
+    {{- if ne .chi "io" }}
+    <ellipse class="fr-aureola" cx="{{ .x }}" cy="{{ sub .y 29 }}" rx="17" ry="5"/>
+    {{- end }}
     {{- if eq .chi "papa" }}
     <line x1="{{ sub .x 8 }}" y1="{{ add .y 9 }}" x2="{{ add .x 8 }}" y2="{{ add .y 9 }}"/>
-    <ellipse class="fr-aureola" cx="{{ .x }}" cy="{{ sub .y 29 }}" rx="17" ry="5"/>
     {{- else }}
     <path d="M{{ sub .x 10 }},{{ add .y 6 }} Q{{ .x }},{{ add .y 16 }} {{ add .x 10 }},{{ add .y 6 }}"/>
     {{- end }}
