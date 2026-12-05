@@ -7,7 +7,7 @@
 </section>
 <section class="sezione stretta">
   <ul class="indizi">
-    {{ range $i, $s := site.Data.puzzle.sigilli }}
+    {{ range $i, $s := hugo.Data.puzzle.sigilli }}
     <li class="rivela">
       <a href="{{ $s.url }}" target="_blank" rel="noopener">
         <span class="indizio-lettera">{{ $s.lettera }}</span>

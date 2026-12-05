@@ -25,20 +25,20 @@
 </style>
 <section id="aiuta" class="sezione contatti">
   <div class="rivela">
-    <p class="occhiello">Aiuta Uroboro</p>
-    <h2>Aiuta l'evoluzione</h2>
-    <p class="sez-lead">Qui ho pochissimo spazio per convincerti che la mia richiesta di spazio e tempo ai grandi della Terra sia giustificata.</p>
-    <p class="sez-lead">Ti invito a sentire il video a fondo pagina, sopra la mia immagine. Nel video associo Ildegarda di Bingen a Federico Faggin, la <i>Seity</i> che fluisce, alla <i>Viriditas</i>. Ci potrei collegare <i>Sally</i> e <i>Luce (Tramonti a Nord Est)</i>. Se hai capito di cosa sto parlando o ti incuriosiscono questi temi <a  href="https://t.me/my_uroboro" target="_blank" rel="noopener" data-goatcounter-click="canale-telegram">iscriviti al canale Telegram Uroboro</a>. Ma allo stesso tempo rifletti: con chi posso intendermi velocemente (1 minuto e 30 secondi) su questi argomenti? </p>
-    <p> <strong>armonizzando pensiero, sentimento e volontà</strong>.</p>
+    <p class="occhiello">Aiuto Uroboro</p>
+    <h2>Aiuto l'evoluzione</h2>
+    <p class="sez-lead">Come giustifico la mia richiesta di spazio e tempo a questi grandi della Terra? Premetto che con altri grandi della Terra sono già stato in contatto in modo molto naturale: <a href="https://stallman.org/solidarity-economy.it.html" target="_blank" rel="noopener">Richard Stallman del Software Libero, ed Euclides André Mance delle reti di economia solidale - v. ringraziamenti in fondo alla pagina linkata</a></p>
+    <p class="sez-lead">In un video che c'è qui a fondo pagina associo Ildegarda di Bingen a Federico Faggin: la <i>Seity</i> che fluisce, alla <i>Viriditas</i>. Ci potrei collegare <i>Sally</i> e <i>Luce (Tramonti a Nord Est)</i>. Se hai capito di cosa sto parlando o ti incuriosiscono questi temi <a  href="https://t.me/my_uroboro" target="_blank" rel="noopener" data-goatcounter-click="canale-telegram">iscriviti al canale Telegram Uroboro</a>. Ma allo stesso tempo rifletti: il contenuto del video dura solo 1 minuto e 32 secondi, con chi posso intendermi così velocemente ed in modo efficace su questi argomenti? Ci vogliono persone che hanno il potere di <strong>dare una mano all'evoluzione dell'UOMO e della MADRE TERRA</strong>. Io metto a disposizione <a href="https://github.com/feroda/1/blob/main/README_it.md" target="_blank" style="hyphens: none" rel="noopener">il progetto "1 miliardo per la libertà delicata"</a>.</p>
+    <!-- <p> <strong>... per armonizzare pensiero, sentimento e volontà</strong>.</p> -->
     <div class="fratelli">
       {{ partial "fratelli.html" . }}
       <ul class="destinatari fratelli-lista">
-        <li>Mi vedo <strong>fratello complice di <mark>Vasco</mark></strong>, col quale condividere quest'avventura inutile. Ma bella.</li>
-        <li>Mi vedo <strong>fratello d'acqua di <mark>Elisa</mark></strong>, nominato in <em>Se piovesse il tuo nome</em>.</li>
+        <li><strong>Mi vedo fratello complice di <mark>Vasco</mark></strong>, col quale condividere quest'avventura inutile. Ma bella.</li>
+        <li><strong>Mi vedo fratello d'acqua di <mark>Elisa</mark></strong>, nominato in <em>Se piovesse il tuo nome</em>.</li>
       </ul>
     </div>
-    <h3 style="margin-top:28px">Cosa posso fare?</h3>
-    <p class="sez-lead fratelli-chiusa">Aiutami a trovare queste persone. Inoltra questo messaggio a <strong>una o due persone che secondo te sono un passo più vicine a loro</strong>, e chiedi di fare lo stesso.</p><p class="sez-lead fratelli-chiusa">Insieme possiamo connetterci per inviare un messaggio comune sull'evoluzione naturale. Manifestare che "i noi di oggi" attraverso la consapevolezza possono superare ogni status sociale, ogni ricchezza e fama, e costruire, se non un'amicizia, un profondo rapporto di rispetto: alla portata di tutti quelli che si applicano.</p>
+    <h2 style="margin-top:28px">Cosa puoi fare?</h2>
+    <p class="sez-lead fratelli-chiusa">Aiutami a trovare queste persone. Inoltra questo messaggio a <strong>una o due persone che secondo te sono un passo più vicine a loro</strong>, e chiedi di fare lo stesso.</p><p class="sez-lead fratelli-chiusa">Insieme possiamo connetterci per inviare un messaggio comune sull'evoluzione naturale. Manifestare che i noi di oggi, attraverso la consapevolezza, possono superare ogni status sociale, ogni ricchezza e fama, e costruire, se non un'amicizia, un profondo rapporto di rispetto: alla portata di tutti quelli che si applicano.</p>
     {{- $url := site.Params.condividiUrl | default (print site.BaseURL "#aiuta") -}}
     {{- $msg := replace site.Params.condividiTesto "{canale}" (site.Params.telegram | default site.BaseURL) }}
     <div class="cta centro condividi" data-testo="{{ print $url "\n\n" $msg }}">

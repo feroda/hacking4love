@@ -1,5 +1,5 @@
 {{/* Il puzzle. Parametri: .mode = "gioca" | "replay" */}}
-{{ $p := site.Data.puzzle }}
+{{ $p := hugo.Data.puzzle }}
 {{ $cfg := dict "immagine" ($p.immagine | relURL) "colonne" $p.colonne "righe" $p.righe }}
 {{ $sigilli := slice }}
 {{ range $p.sigilli }}

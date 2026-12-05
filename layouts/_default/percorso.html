@@ -11,18 +11,18 @@
     <h2>Le tappe che mi hanno portato qui</h2>
   </header>
   {{ $nomi := dict "personale" "Personale" "lavoro" "Lavoro" "gnu" "Software libero" "maniacale" "Episodio maniacale" }}
-  {{ $usati := slice }}{{ range site.Data.tappe }}{{ with .tipo }}{{ $usati = $usati | append . }}{{ end }}{{ end }}
+  {{ $usati := slice }}{{ range hugo.Data.tappe }}{{ with .tipo }}{{ $usati = $usati | append . }}{{ end }}{{ end }}
   <ul class="linea-legenda">
     {{ range slice "personale" "lavoro" "gnu" "maniacale" }}{{ if in $usati . }}<li>{{ partial "icona-tappa.html" . }}{{ index $nomi . }}</li>{{ end }}{{ end }}
-    {{ if and site.Data.tappe_cifrate (not (in $usati "maniacale")) }}<li class="legenda-riservata" hidden>{{ partial "icona-tappa.html" "maniacale" }}{{ index $nomi "maniacale" }}</li>{{ end }}
+    {{ if and hugo.Data.tappe_cifrate (not (in $usati "maniacale")) }}<li class="legenda-riservata" hidden>{{ partial "icona-tappa.html" "maniacale" }}{{ index $nomi "maniacale" }}</li>{{ end }}
   </ul>
   <ol class="linea">
-    {{ range site.Data.tappe }}
+    {{ range hugo.Data.tappe }}
     <li class="rivela{{ if not .chiave }} tappa-extra{{ end }}">{{ partial "icona-tappa.html" (.tipo | default "personale") }}<time>{{ .quando }}</time><h3>{{ .titolo }}</h3>{{ with .testo }}<p>{{ . }}</p>{{ end }}{{ with .link }}<p class="tappa-link">{{ range $i, $l := . }}{{ if $i }} · {{ end }}<a href="{{ if hasPrefix $l.url "http" }}{{ $l.url }}{{ else }}{{ strings.TrimPrefix "/" $l.url | relURL }}{{ end }}" target="_blank" rel="noopener">{{ $l.testo }} ↗</a>{{ end }}</p>{{ end }}</li>
     {{ end }}
   </ol>
-  <p class="cta centro"><button type="button" class="btn vuoto linea-tutte" hidden aria-expanded="false" data-chiuso="Mostra tutto il percorso ({{ len site.Data.tappe }} tappe)" data-aperto="Mostra solo le tappe principali">Mostra tutto il percorso ({{ len site.Data.tappe }} tappe)</button></p>
-  {{ with site.Data.tappe_cifrate }}
+  <p class="cta centro"><button type="button" class="btn vuoto linea-tutte" hidden aria-expanded="false" data-chiuso="Mostra tutto il percorso ({{ len hugo.Data.tappe }} tappe)" data-aperto="Mostra solo le tappe principali">Mostra tutto il percorso ({{ len hugo.Data.tappe }} tappe)</button></p>
+  {{ with hugo.Data.tappe_cifrate }}
   {{/* Tappe riservate: qui c'è solo il testo cifrato (cifra_tappe_riservate.py), main.js lo apre con la password */}}
   <form class="riservate" data-base="{{ "/" | relURL }}" data-cifrato="{{ . | jsonify }}" hidden>
     <p>Alcune tappe sono riservate: chiedimi la password.</p>
@@ -54,7 +54,7 @@
     <h2>Tre azioni per la nostra società</h2>
   </header>
   <div class="carte soluzioni">
-    {{ range site.Data.soluzioni }}
+    {{ range hugo.Data.soluzioni }}
     <article class="carta rivela">
       {{ with .ambito }}<p class="occhiello">{{ . }}</p>{{ end }}
       <h3>{{ .titolo }}</h3>

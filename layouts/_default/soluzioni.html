@@ -19,7 +19,7 @@
     <h2>Pezzo per pezzo</h2>
   </header>
   <ol class="passi">
-    {{ range $i, $s := site.Data.puzzle.sigilli }}
+    {{ range $i, $s := hugo.Data.puzzle.sigilli }}
     <li class="passo rivela">
       <span class="passo-lettera">{{ $s.lettera }}</span>
       <div>

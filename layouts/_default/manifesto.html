@@ -77,7 +77,7 @@
 {{ partial "angelo-luce.html" . }}
 
 <section id="cantanti" class="cantanti sezione" aria-labelledby="ct-titolo">
-  {{ with site.Data.citazioni }}
+  {{ with hugo.Data.citazioni }}
   <header class="sez-testa rivela">
     <p class="occhiello">Le loro parole</p>
     <h2 id="ct-titolo">{{ .titolo }}</h2>
