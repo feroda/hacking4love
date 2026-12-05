@@ -1,5 +1,5 @@
 baseURL = "https://hacking4love.it/"
-languageCode = "it-IT"
+locale = "it-IT"
 defaultContentLanguage = "it"
 title = "Hacking 4 Love"
 enableRobotsTXT = true
