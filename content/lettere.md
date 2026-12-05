@@ -3,7 +3,7 @@ title: "Lettere"
 sottotitolo: "Ho scritto a tre persone. Ognuna può leggere quello che ho scritto alle altre."
 layout: "lettere"
 noindex: true
-# Niente linguette «Aiuta Uroboro» ai lati in questa pagina
+# Niente linguette «Io aiuto Uroboro» ai lati in questa pagina
 linguette: false
 sitemap:
   disable: true

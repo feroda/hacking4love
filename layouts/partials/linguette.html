@@ -1,4 +1,4 @@
-{{- /* Linguette dorate fisse ai due lati, verso la call to action «Aiuta Uroboro».
+{{- /* Linguette dorate fisse ai due lati, verso la call to action «Io aiuto Uroboro».
        Sulle pagine che hanno la sezione #aiuta restano nella pagina, altrove portano alla home. */ -}}
 {{- $haAiuta := or .IsHome (in (slice "manifesto" "percorso" "soluzioni") .Layout) -}}
 {{- $href := cond $haAiuta "#aiuta" ("/#aiuta" | relURL) -}}
@@ -17,11 +17,11 @@
 @media (max-width:640px){.linguetta{font-size:9px;padding:10px 3px;gap:5px;letter-spacing:.08em}}
 @media print{.linguetta{display:none}}
 </style>
-<a class="linguetta linguetta-sx" href="{{ $href }}">Aiuta Uroboro <i>✦</i> Aiuta l'UOMO</a>
-<a class="linguetta linguetta-dx" href="{{ $href }}" aria-hidden="true" tabindex="-1">Aiuta Uroboro <i>✦</i> Aiuta l'UOMO</a>
+<a class="linguetta linguetta-sx" href="{{ $href }}">Io aiuto Uroboro <i>✦</i> Io aiuto l'UOMO</a>
+<a class="linguetta linguetta-dx" href="{{ $href }}" aria-hidden="true" tabindex="-1">Io aiuto Uroboro <i>✦</i> Io aiuto l'UOMO</a>
 <script>
 (function () {
-  // Quando la sezione «Aiuta Uroboro» è sullo schermo le linguette si fanno da parte.
+  // Quando la sezione «Io aiuto Uroboro» è sullo schermo le linguette si fanno da parte.
   var s = document.getElementById('aiuta');
   if (!s || !('IntersectionObserver' in window)) return;
   new IntersectionObserver(function (e) {

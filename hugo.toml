@@ -23,7 +23,7 @@ disableKinds = ["taxonomy", "term"]
   # Codice GoatCounter: la parte prima di .goatcounter.com (es. "hacking4love").
   # Vuoto = nessuno script di statistiche.
   goatcounter = "feroda"
-  # Messaggio dei bottoni «Condividi» (WhatsApp, Telegram, menu del telefono) in «Aiuta Uroboro».
+  # Messaggio dei bottoni «Condividi» (WhatsApp, Telegram, menu del telefono) in «Io aiuto Uroboro».
   # Il link condividiUrl va in testa al messaggio, poi una riga vuota e il testo.
   # {canale} nel testo diventa il link al canale Telegram (parametro telegram): se cambi canale, il messaggio si aggiorna da solo.
   condividiTesto = "Scopri la vision di Luca Ferroni: siamo alla fine di un'era. È necessario rimettere l'UOMO al centro. Luca Ferroni dice che si può fare ({canale}) con persone consapevoli come il Papa, Vasco Rossi o Elisa o altri cantanti. Se conosci qualcuno più vicino a loro, inoltragli questo messaggio. Grazie 👍"
@@ -62,10 +62,10 @@ disableKinds = ["taxonomy", "term"]
   #   url = "/articoli/"
   #   weight = 40
   [[menus.main]]
-    name = "Aiuta Uroboro"
+    name = "Io aiuto Uroboro"
     url = "/#aiuta"
     weight = 50
 
-# I commenti HTML scritti apposta (es. la frase nascosta in «Aiuta Uroboro») restano nel sorgente anche con --minify
+# I commenti HTML scritti apposta (es. la frase nascosta in «Io aiuto Uroboro») restano nel sorgente anche con --minify
 [minify.tdewolff.html]
   keepComments = true
